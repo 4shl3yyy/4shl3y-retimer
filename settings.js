@@ -1,5 +1,5 @@
 const mod_message_default =
-	"Ashley: Retimed (Start Frame: ${SF}, End Frame: ${EF}, FPS: ${FPS}, Total Time: ${TT}) M~Meow~ Retimed with 4shl3y's retimer."
+	"Ashley: Retimed (Start Frame: ${SF}, End Frame: ${EF}, FPS: ${FPS}, Total Time: ${TT}) M~Meow~ Retimed with 4shl3y's retimer.";
 
 /* Set all the settings any time someone loads a page */
 function set_settings()
